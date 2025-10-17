@@ -1,0 +1,9 @@
+google-adk
+pytest
+pytest-asyncio
+pandas
+tabulate
+tqdm
+scikit-learn
+qdrant-client
+certifi
